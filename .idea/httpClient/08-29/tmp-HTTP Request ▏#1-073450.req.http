@@ -1,0 +1,11 @@
+// Size: 73 B
+### HTTP Request ▏#1
+POST http://localhost:9001/api/billing/create HTTP/1.1
+Content-Type: application/json
+Content-Length: 73
+
+{
+  "patientId": "12333",
+  "name": "ansh",
+  "email": "ans@gmail.com"
+}
